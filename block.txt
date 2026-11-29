@@ -129,6 +129,7 @@ ads.tiktok.com
 ads.yahoo.com
 ads.youtube.com
 ads30.adcolony.com
+adsdk.bing.net
 adsdk.microsoft.com
 adsdk.zeasn.tv
 adserver.unityads.unity3d.com
@@ -337,6 +338,7 @@ cdn.ravenjs.com
 cdn.rutarget.ru
 cdn.skcrtxr.com
 cdn.snigelweb.com
+cdn.taboola.com
 cdn.targetads.io
 cdn.tinypass.com
 cdn.traffmovie.com
