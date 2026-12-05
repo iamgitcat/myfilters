@@ -176,3 +176,5 @@ www.pochta.ru##.PageContainer-sc-1d3tiqt-0.jKpzOH > .Box-sc-7ax6ia-0.fDZShb
 www.pochta.ru##[src*="https\:\/\/www\.pochta\.ru\/assets\/1116_px_8e2ce9d98e_2_c927e5b90e\.svg"]
 www.pochta.ru###main_bottom_under_slider
 www.pochta.ru###traking-page
+armor.wotinspector.com###Ad_6690c8a1fe8a4b439739b7b38ba61a50 > .mx-auto.my-4.max-w-screen-lg > .bg-destructive.text-destructive-foreground.px-1.leading-none
+armor.wotinspector.com##.mx-auto.my-4.max-w-screen-lg.max-h-80 > .bg-destructive.text-destructive-foreground.px-1.leading-none
