@@ -82,6 +82,7 @@ Media.net
 a-ring.msedge.net
 a.adspector.io
 a.kupibilet.ru
+a.ussp.io
 a.utraff.com
 a.wb.ru
 a1.api.bbc.co.uk
@@ -377,6 +378,7 @@ cm.a.mts.ru
 cm.tns-counter.ru
 cmp.inmobi.com
 cmp.osano.com
+cmr.bidderstack.com
 cnb.cnews.ru
 cnlogs.umeng.com
 cnlogs.umengcloud.com
@@ -504,6 +506,7 @@ events.character.ai
 events.framer.com
 events.hotjar.io
 events.mapbox.com
+events.myweb3id.io
 events.mz.unity3d.com
 events.reddit.com
 events.redditmedia.com
@@ -1004,6 +1007,7 @@ sts.applovin.com
 stun.hitv.com
 subscriptions-api.superwall.com
 surveys.hotjar.com
+sync.adsp.io
 sync.bumlam.com
 sync.dmp.otm-r.com
 sync.gonet-ads.com
