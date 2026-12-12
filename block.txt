@@ -720,6 +720,7 @@ metrics.crpt.ru
 metrics.data.hicloud.com
 metrics.icloud.com
 metrics.mzstatic.com
+metrics.prom.third-party-app.sberdevices.ru
 metrics2.data.hicloud.com
 metrika.kontur.ru
 metrika.yandex.ru
@@ -1002,6 +1003,7 @@ stats.jpush.cn
 stats.rustore.ru
 stats.vk-portal.net
 stats.wp.com
+stmtag.ru
 stripe.network
 sts.applovin.com
 stun.hitv.com
