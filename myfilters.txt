@@ -178,3 +178,5 @@ www.pochta.ru###main_bottom_under_slider
 www.pochta.ru###traking-page
 armor.wotinspector.com###Ad_6690c8a1fe8a4b439739b7b38ba61a50 > .mx-auto.my-4.max-w-screen-lg > .bg-destructive.text-destructive-foreground.px-1.leading-none
 armor.wotinspector.com##.mx-auto.my-4.max-w-screen-lg.max-h-80 > .bg-destructive.text-destructive-foreground.px-1.leading-none
+
+whoer.net###render-mini-banners
